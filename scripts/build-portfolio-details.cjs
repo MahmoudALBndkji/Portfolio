@@ -1300,7 +1300,7 @@ const portfolioDetails = {
       },
       {
         title: "Home & Search Screen",
-        src: "assets/img/portfolio/worldNews/3_ Main_Search_Page.webp",
+        src: "assets/img/portfolio/worldNews/3_Main_Search_Page.webp",
         alt: "Home & Search Screen",
       },
       {

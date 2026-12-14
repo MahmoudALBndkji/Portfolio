@@ -58,7 +58,7 @@ const RULES = [
   { match: /^hero_scetion\//, maxWidth: 640, quality: 72 },
 ];
 
-// Spaces are allowed in the path: one screenshot is named "3_ Main_Search_Page.png".
+// Paths may contain spaces: match anything up to the closing quote.
 const IMG_REF = /assets\/img\/[^"'()<>]+?\.(?:png|jpe?g|gif)/gi;
 
 function collectSources() {
