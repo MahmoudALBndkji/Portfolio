@@ -49,13 +49,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <!-- Google Fonts (display=swap avoids invisible text during font load; Cairo = Arabic) -->
   <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Jost:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i|Cairo:400,500,600,700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Jost:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
     rel="stylesheet" />
+  <!-- The hero illustration is the largest above-the-fold image: fetch it early -->
+  <link rel="preload" as="image" href="assets/img/hero_scetion/hero-img.webp" type="image/webp"
+    fetchpriority="high" />
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
   <!-- Main CSS File -->
@@ -68,10 +70,10 @@
     <div class="container d-flex align-items-center">
       <a href="index.html">
         <h1 class="logo me-auto" title="logo" data-ar-title="الشعار">
-          <img src="assets/img/hero_scetion/leftTag.png" alt="" loading="lazy" decoding="async" />
+          <img src="assets/img/hero_scetion/leftTag.webp" width="110" height="210" alt="" loading="lazy" decoding="async" />
           <a href="index.html">Mahmoud</a>
           <a href="index.html">
-            <img src="assets/img/hero_scetion/rightTag.png" alt="" loading="lazy" decoding="async" />
+            <img src="assets/img/hero_scetion/rightTag.webp" width="187" height="237" alt="" loading="lazy" decoding="async" />
           </a>
         </h1>
       </a>
@@ -171,8 +173,11 @@
           <h2>
             <span data-ar="أهلًا بك في معرض أعمالي!">Welcome To My Portfolio !</span>
             <span class="wave">
-              <img src="assets/img/hero_scetion/hi.gif" alt="hi" width="35" title="hi" data-ar-alt="مرحبًا"
-                data-ar-title="مرحبًا" loading="lazy" decoding="async" />
+              <picture>
+                <source srcset="assets/img/hero_scetion/hi.webp" type="image/webp" />
+                <img src="assets/img/hero_scetion/hi.gif" alt="hi" width="35" height="34" title="hi"
+                  data-ar-alt="مرحبًا" data-ar-title="مرحبًا" decoding="async" />
+              </picture>
             </span>
           </h2>
           <h1>Mahmoud AL-Bndkji</h1>
@@ -222,11 +227,15 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-in" data-aos-delay="200">
-          <img src="assets/img/hero_scetion/hero-img.gif" class="img-fluid animated hero-illustration"
-            alt="Decorative hero illustration" width="480" height="480" title="Hero illustration"
-            data-ar-alt="رسم توضيحي زخرفي" data-ar-title="رسم توضيحي" fetchpriority="high"
-            decoding="async" sizes="(max-width: 991px) 70vw, 480px" />
+        <!-- No AOS on the hero image: the entrance animation delayed its paint (LCP). -->
+        <div class="col-lg-6 order-1 order-lg-2 hero-img">
+          <picture>
+            <source srcset="assets/img/hero_scetion/hero-img.webp" type="image/webp" />
+            <img src="assets/img/hero_scetion/hero-img.gif" class="img-fluid animated hero-illustration"
+              alt="Decorative hero illustration" width="480" height="480" title="Hero illustration"
+              data-ar-alt="رسم توضيحي زخرفي" data-ar-title="رسم توضيحي" fetchpriority="high" decoding="async"
+              sizes="(max-width: 991px) 70vw, 480px" />
+          </picture>
         </div>
       </div>
     </div>
@@ -243,7 +252,7 @@
         </div>
         <div class="row align-items-center g-4">
           <div class="col-lg-6 d-flex align-items-center" data-aos="fade-right" data-aos-delay="100">
-            <img src="assets/img/aboutMe_scection/myPhoto.jpg" class="mx-auto d-block about-photo" alt="my Photo" title="my Photo"
+            <img src="assets/img/aboutMe_scection/myPhoto.webp" width="640" height="640" class="mx-auto d-block about-photo" alt="my Photo" title="my Photo"
               data-ar-alt="صورتي" data-ar-title="صورتي" loading="lazy" decoding="async" />
           </div>
           <div class="col-lg-6 pt-2 pt-lg-0 about-content-panel" data-aos="fade-left" data-aos-delay="100">
@@ -297,37 +306,37 @@
       <div class="swiper certificateSwiper" dir="ltr">
         <div class="swiper-wrapper">
           <div class="swiper-slide">
-            <img src="assets/img/certificates/1.jpg" alt="Certificate 1" data-ar-alt="شهادة 1" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/1.webp" width="900" height="669" alt="Certificate 1" data-ar-alt="شهادة 1" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/2.jpg" alt="Certificate 2" data-ar-alt="شهادة 2" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/2.webp" width="900" height="669" alt="Certificate 2" data-ar-alt="شهادة 2" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/3.jpg" alt="Certificate 3" data-ar-alt="شهادة 3" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/3.webp" width="900" height="669" alt="Certificate 3" data-ar-alt="شهادة 3" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/4.jpg" alt="Certificate 4" data-ar-alt="شهادة 4" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/4.webp" width="900" height="669" alt="Certificate 4" data-ar-alt="شهادة 4" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/5.jpg" alt="Certificate 5" data-ar-alt="شهادة 5" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/5.webp" width="900" height="669" alt="Certificate 5" data-ar-alt="شهادة 5" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/6.jpg" alt="Certificate 6" data-ar-alt="شهادة 6" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/6.webp" width="900" height="669" alt="Certificate 6" data-ar-alt="شهادة 6" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/7.jpg" alt="Certificate 7" data-ar-alt="شهادة 7" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/7.webp" width="900" height="669" alt="Certificate 7" data-ar-alt="شهادة 7" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/8.jpg" alt="Certificate 8" data-ar-alt="شهادة 8" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/8.webp" width="900" height="669" alt="Certificate 8" data-ar-alt="شهادة 8" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/9.jpg" alt="Certificate 9" data-ar-alt="شهادة 9" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/9.webp" width="900" height="669" alt="Certificate 9" data-ar-alt="شهادة 9" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/10.jpg" alt="Certificate 10" data-ar-alt="شهادة 10" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/10.webp" width="900" height="669" alt="Certificate 10" data-ar-alt="شهادة 10" loading="lazy" decoding="async" />
           </div>
           <div class="swiper-slide">
-            <img src="assets/img/certificates/11.png" alt="Certificate 11" data-ar-alt="شهادة 11" loading="lazy" decoding="async" />
+            <img src="assets/img/certificates/11.webp" width="900" height="637" alt="Certificate 11" data-ar-alt="شهادة 11" loading="lazy" decoding="async" />
           </div>
         </div>
       </div>
@@ -364,15 +373,15 @@
         <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile filter-web filter-desktop">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/wakeed/1_Dashboard_Page.jpg" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/wakeed/1_Dashboard_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="وكيد">Wakeed</h4>
               <p data-ar="تطبيق موبايل وويب وسطح مكتب">Mobile, Web & Desktop Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="wakeed_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/wakeed/1_Dashboard_Page.jpg"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/wakeed/1_Dashboard_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -380,15 +389,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-web">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/alArjawi/1_Dashboard_Page.jpg" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/alArjawi/1_Dashboard_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="نظام العرجاوي ERP">Al-Arjawi ERP</h4>
               <p data-ar="تطبيق ويب">Web Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="al_arjawi_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/alArjawi/1_Dashboard_Page.jpg"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/alArjawi/1_Dashboard_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -396,15 +405,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/messilahBeach/1_Splash_Page.jpg" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/messilahBeach/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="شاطئ المسيلة">Messilah Beach</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="messilah_beach_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/messilahBeach/1_Splash_Page.jpg"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/messilahBeach/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -412,15 +421,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/clinicCode/1_Home_and_Booking_Pages.jpg" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/clinicCode/1_Home_and_Booking_Pages.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Clinic Code</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="clinic_code_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/clinicCode/1_Home_and_Booking_Pages.jpg"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/clinicCode/1_Home_and_Booking_Pages.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -428,15 +437,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/newparkAgents/1_Home_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/newparkAgents/1_Home_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>NewPark Agents</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="newpark_agents_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/newparkAgents/1_Home_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/newparkAgents/1_Home_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -444,15 +453,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/taMew/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/taMew/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="نظام الحضور والانصراف لوزارة الكهرباء والماء والطاقة المتجددة">Time Attendance For Ministry of Electricity Water and Renewable Energy</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="time_attendance_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/taMew/1_Splash_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/taMew/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -460,15 +469,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile filter-web">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/treema/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/treema/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Treema</h4>
               <p data-ar="تطبيق موبايل وويب">Mobile & Web Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="treema_details.html" class="details-link" title="More Details" data-ar-title="مزيد من التفاصيل"><i
-                    class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/treema/1_Splash_Page.png"
+                    class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/treema/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -476,15 +485,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile filter-web">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/spotBooks/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/spotBooks/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Spot Books POS</h4>
               <p data-ar="تطبيق موبايل وويب">Mobile & Web Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="spot_books_pos_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/spotBooks/1_Splash_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/spotBooks/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -492,15 +501,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/openVpn/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/openVpn/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Open VPN</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="open_vpn_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/openVpn/1_Splash_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/openVpn/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -508,15 +517,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/assetManagement/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/assetManagement/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="إدارة الأصول">Asset Management</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="asset_management_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/assetManagement/1_Splash_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/assetManagement/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -524,15 +533,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/rdsBox/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/rdsBox/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>RDS Box</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="rds_box_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/rdsBox/1_Splash_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/rdsBox/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -540,15 +549,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/wafra/1_Splash_Screen.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/wafra/1_Splash_Screen.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="جمعية الوفرة">Wafra</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="wafra_details.html" class="details-link" title="More Details" data-ar-title="مزيد من التفاصيل"><i
-                    class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/wafra/1_Splash_Screen.png"
+                    class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/wafra/1_Splash_Screen.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -556,15 +565,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/beaconReader/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/beaconReader/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Beacon Reader</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="beacon_reader_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/beaconReader/1_Splash_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/beaconReader/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -572,15 +581,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/alsafaExchange/1_Splash_Screen.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/alsafaExchange/1_Splash_Screen.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Alsafa Exchange</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="alsafa_exchange_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/alsafaExchange/1_Splash_Screen.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/alsafaExchange/1_Splash_Screen.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -588,15 +597,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/trasoolOnline/1_Splash_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/trasoolOnline/1_Splash_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Trasool Online</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="trasool_online_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/trasoolOnline/1_Splash_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/trasoolOnline/1_Splash_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -604,15 +613,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/realEstate/1_OnBoarding_and_Login_Page.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/realEstate/1_OnBoarding_and_Login_Page.webp" width="1100" height="836" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="تطبيق العقارات">Real Estate</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="real_estate_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/realEstate/1_OnBoarding_and_Login_Page.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/realEstate/1_OnBoarding_and_Login_Page.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -620,15 +629,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/toKnowMe/1_Intro.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/toKnowMe/1_Intro.webp" width="957" height="727" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>To Know Me</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="toKnowMe_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/toKnowMe/1_Intro.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/toKnowMe/1_Intro.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i
                     class="bi bi-aspect-ratio" title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -636,15 +645,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/salla/1_Intro.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/salla/1_Intro.webp" width="957" height="727" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Sallate</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="sallate_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/Sallate/1_Intro.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/salla/1_Intro.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i class="bi bi-aspect-ratio"
                     title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -652,15 +661,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/worldNews/1_Intro.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/worldNews/1_Intro.webp" width="957" height="727" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>World News</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="worldNews_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/worldNews/1_Intro.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/worldNews/1_Intro.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i class="bi bi-aspect-ratio"
                     title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -668,15 +677,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-mobile">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/ponderMore/1_Intro.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/ponderMore/1_Intro.webp" width="957" height="727" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Ponder More</h4>
               <p data-ar="تطبيق موبايل">Mobile Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="ponderMore_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/ponderMore/1_Intro.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/ponderMore/1_Intro.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i class="bi bi-aspect-ratio"
                     title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -684,15 +693,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-desktop">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/databaseManagement/1_Login_Main_Screen.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/databaseManagement/1_Login_Main_Screen.webp" width="957" height="727" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4 data-ar="إدارة قواعد البيانات">Database Management</h4>
               <p data-ar="تطبيق سطح مكتب">Desktop Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="databaseManagement_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/databaseManagement/1_Login_Main_Screen.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/databaseManagement/1_Login_Main_Screen.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i class="bi bi-aspect-ratio"
                     title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -700,15 +709,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-desktop">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/mallToGo/1_Intro.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/mallToGo/1_Intro.webp" width="957" height="727" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Mall To Go</h4>
               <p data-ar="تطبيق سطح مكتب">Desktop Applicatoin</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="mallToGo_details.html" class="details-link"
-                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/mallToGo/1_Intro.png"
+                  title="More Details" data-ar-title="مزيد من التفاصيل"><i class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/mallToGo/1_Intro.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i class="bi bi-aspect-ratio"
                     title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -716,15 +725,15 @@
           </div>
           <div class="col-lg-4 col-md-6 portfolio-item filter-web">
             <div class="portfolio-img">
-              <img src="assets/img/portfolio/Lister/1_Intro.png" class="img-fluid" alt="" decoding="async" />
+              <img src="assets/img/portfolio/Lister/1_Intro.webp" width="957" height="727" class="img-fluid" alt="" decoding="async" loading="lazy" />
             </div>
             <div class="portfolio-info">
               <h4>Lister</h4>
               <p data-ar="تطبيق ويب">Web Application</p>
               <div class="links">
                 <a onclick="buttonAudio.play();" href="lister_details.html" class="details-link" title="More Details" data-ar-title="مزيد من التفاصيل"><i
-                    class="bx bx-link"></i></a>
-                <a onclick="buttonAudio.play();" href="assets/img/portfolio/Lister/1_Intro.png"
+                    class="bi bi-box-arrow-up-right"></i></a>
+                <a onclick="buttonAudio.play();" href="assets/img/portfolio/Lister/1_Intro.webp"
                   data-gallery="portfolioGallery" class="portfolio-lightbox preview-link"><i class="bi bi-aspect-ratio"
                     title="Zoom in" data-ar-title="تكبير"></i></a>
               </div>
@@ -746,7 +755,7 @@
           <ol>
             <li style="--accent-color: #d97757">
               <div class="icon">
-                <img src="assets/icons/claude.svg" alt="Claude Code Icon" title="Claude Code Icon" data-ar-alt="أيقونة Claude Code" data-ar-title="أيقونة Claude Code" loading="lazy"
+                <img src="assets/icons/claude.svg" width="48" height="48" alt="Claude Code Icon" title="Claude Code Icon" data-ar-alt="أيقونة Claude Code" data-ar-title="أيقونة Claude Code" loading="lazy"
                   decoding="async" />
               </div>
               <div class="title">Claude Code</div>
@@ -756,7 +765,7 @@
             </li>
             <li style="--accent-color: #1f2937">
               <div class="icon">
-                <img src="assets/icons/cursor.svg" alt="Cursor Icon" title="Cursor Icon" data-ar-alt="أيقونة Cursor" data-ar-title="أيقونة Cursor" loading="lazy"
+                <img src="assets/icons/cursor.svg" width="48" height="48" alt="Cursor Icon" title="Cursor Icon" data-ar-alt="أيقونة Cursor" data-ar-title="أيقونة Cursor" loading="lazy"
                   decoding="async" />
               </div>
               <div class="title">Cursor</div>
@@ -780,7 +789,7 @@
             </li>
             <li style="--accent-color: #64748b">
               <div class="icon">
-                <img src="assets/icons/mcp.svg" alt="Model Context Protocol Icon" title="Model Context Protocol Icon" data-ar-alt="أيقونة Model Context Protocol" data-ar-title="أيقونة Model Context Protocol"
+                <img src="assets/icons/mcp.svg" width="48" height="48" alt="Model Context Protocol Icon" title="Model Context Protocol Icon" data-ar-alt="أيقونة Model Context Protocol" data-ar-title="أيقونة Model Context Protocol"
                   loading="lazy" decoding="async" />
               </div>
               <div class="title" data-ar="خوادم MCP">MCP Servers</div>
@@ -790,7 +799,7 @@
             </li>
             <li style="--accent-color: #3ddc84">
               <div class="icon">
-                <img src="assets/icons/androidStudio.png" alt="Android Studio Icon" title="Android Studio Icon" data-ar-alt="أيقونة Android Studio" data-ar-title="أيقونة Android Studio"
+                <img src="assets/icons/androidStudio.png" width="48" height="48" alt="Android Studio Icon" title="Android Studio Icon" data-ar-alt="أيقونة Android Studio" data-ar-title="أيقونة Android Studio"
                   loading="lazy" decoding="async" />
               </div>
               <div class="title">Android Studio</div>
@@ -800,7 +809,7 @@
             </li>
             <li style="--accent-color: #147efb">
               <div class="icon">
-                <img src="assets/icons/xcode.svg" alt="Xcode Icon" title="Xcode Icon" data-ar-alt="أيقونة Xcode" data-ar-title="أيقونة Xcode" loading="lazy" decoding="async" />
+                <img src="assets/icons/xcode.svg" width="48" height="48" alt="Xcode Icon" title="Xcode Icon" data-ar-alt="أيقونة Xcode" data-ar-title="أيقونة Xcode" loading="lazy" decoding="async" />
               </div>
               <div class="title">Xcode</div>
               <div class="descr" data-ar="التكامل الأصلي مع <span>iOS بلغة Swift</span>، والتوقيع، والنشر على App Store">
@@ -809,7 +818,7 @@
             </li>
             <li style="--accent-color: #ffa000">
               <div class="icon">
-                <img src="assets/icons/firebase.svg" alt="Firebase Icon" title="Firebase Icon" data-ar-alt="أيقونة Firebase" data-ar-title="أيقونة Firebase" loading="lazy"
+                <img src="assets/icons/firebase.svg" width="48" height="48" alt="Firebase Icon" title="Firebase Icon" data-ar-alt="أيقونة Firebase" data-ar-title="أيقونة Firebase" loading="lazy"
                   decoding="async" />
               </div>
               <div class="title">Firebase</div>
@@ -819,7 +828,7 @@
             </li>
             <li style="--accent-color: #0078d7">
               <div class="icon">
-                <img src="assets/icons/visualStudioCode.png" alt="Visual Studio Code Icon"
+                <img src="assets/icons/visualStudioCode.png" width="48" height="48" alt="Visual Studio Code Icon"
                   title="Visual Studio Code Icon" data-ar-alt="أيقونة Visual Studio Code" data-ar-title="أيقونة Visual Studio Code" loading="lazy" decoding="async" />
               </div>
               <div class="title">VS Code</div>
@@ -829,7 +838,7 @@
             </li>
             <li style="--accent-color: #f34f29">
               <div class="icon">
-                <img src="assets/icons/git.png" alt="Git Icon" title="Git Icon" data-ar-alt="أيقونة Git" data-ar-title="أيقونة Git" loading="lazy" decoding="async" />
+                <img src="assets/icons/git.png" width="48" height="48" alt="Git Icon" title="Git Icon" data-ar-alt="أيقونة Git" data-ar-title="أيقونة Git" loading="lazy" decoding="async" />
               </div>
               <div class="title">Git &amp; CI</div>
               <div class="descr" data-ar="Conventional Commits، ومراجعات PR، وخطوط CI <span>(GitHub، Bitbucket)</span>">
@@ -838,7 +847,7 @@
             </li>
             <li style="--accent-color: #a259ff">
               <div class="icon">
-                <img src="assets/icons/figma.png" alt="Figma Icon" title="Figma Icon" data-ar-alt="أيقونة Figma" data-ar-title="أيقونة Figma" loading="lazy" decoding="async" />
+                <img src="assets/icons/figma.png" width="48" height="48" alt="Figma Icon" title="Figma Icon" data-ar-alt="أيقونة Figma" data-ar-title="أيقونة Figma" loading="lazy" decoding="async" />
               </div>
               <div class="title">Figma</div>
               <div class="descr" data-ar="تحويل التصاميم إلى واجهات مطابقة بدقة عبر <span>Dev Mode</span>">
@@ -847,7 +856,7 @@
             </li>
             <li style="--accent-color: #ff6c37">
               <div class="icon">
-                <img src="assets/icons/postman.png" alt="Postman Icon" title="Postman Icon" data-ar-alt="أيقونة Postman" data-ar-title="أيقونة Postman" loading="lazy" decoding="async" />
+                <img src="assets/icons/postman.png" width="48" height="48" alt="Postman Icon" title="Postman Icon" data-ar-alt="أيقونة Postman" data-ar-title="أيقونة Postman" loading="lazy" decoding="async" />
               </div>
               <div class="title">Postman</div>
               <div class="descr" data-ar="اختبار <span>واجهات REST</span> وتوثيقها مع فريق الواجهة الخلفية">
@@ -856,7 +865,7 @@
             </li>
             <li style="--accent-color: #0052cc">
               <div class="icon">
-                <img src="assets/icons/jira.svg" alt="Jira Icon" title="Jira Icon" data-ar-alt="أيقونة Jira" data-ar-title="أيقونة Jira" loading="lazy" decoding="async" />
+                <img src="assets/icons/jira.svg" width="48" height="48" alt="Jira Icon" title="Jira Icon" data-ar-alt="أيقونة Jira" data-ar-title="أيقونة Jira" loading="lazy" decoding="async" />
               </div>
               <div class="title">Jira</div>
               <div class="descr" data-ar="تخطيط السبرنت، والتذاكر، ولوحات <span>Agile</span> المرتبطة بكل commit">
@@ -865,7 +874,7 @@
             </li>
             <li style="--accent-color: #362d59">
               <div class="icon">
-                <img src="assets/icons/sentry.svg" alt="Sentry Icon" title="Sentry Icon" data-ar-alt="أيقونة Sentry" data-ar-title="أيقونة Sentry" loading="lazy" decoding="async" />
+                <img src="assets/icons/sentry.svg" width="48" height="48" alt="Sentry Icon" title="Sentry Icon" data-ar-alt="أيقونة Sentry" data-ar-title="أيقونة Sentry" loading="lazy" decoding="async" />
               </div>
               <div class="title">Sentry</div>
               <div class="descr" data-ar="مراقبة الأعطال والأخطاء مع <span>صحة الإصدارات</span> والفرز السريع">
@@ -874,7 +883,7 @@
             </li>
             <li style="--accent-color: #2ead33">
               <div class="icon">
-                <img src="assets/icons/playwright.svg" alt="Playwright Icon" title="Playwright Icon" data-ar-alt="أيقونة Playwright" data-ar-title="أيقونة Playwright" loading="lazy"
+                <img src="assets/icons/playwright.svg" width="48" height="48" alt="Playwright Icon" title="Playwright Icon" data-ar-alt="أيقونة Playwright" data-ar-title="أيقونة Playwright" loading="lazy"
                   decoding="async" />
               </div>
               <div class="title">Playwright</div>
@@ -929,7 +938,7 @@
               <div class="techniques-wrap">
                 <div class="techniques-item">
                   <div class="d-flex align-items-center justify-content-center">
-                    <img src="assets/img/techniques_section/dart.png" class="techniques-img img-fluid" alt="Dart"
+                    <img src="assets/img/techniques_section/dart.webp" width="375" height="375" class="techniques-img img-fluid" alt="Dart"
                       title="Dart" loading="lazy" decoding="async" />
                   </div>
                   <h3>Dart</h3>
@@ -941,7 +950,7 @@
               <div class="techniques-wrap">
                 <div class="techniques-item">
                   <div class="d-flex align-items-center justify-content-center">
-                    <img src="assets/img/techniques_section/flutter.png" class="techniques-img img-fluid" alt="Flutter"
+                    <img src="assets/img/techniques_section/flutter.webp" width="400" height="400" class="techniques-img img-fluid" alt="Flutter"
                       title="Flutter" loading="lazy" decoding="async" />
                   </div>
                   <h3>Flutter</h3>
@@ -953,7 +962,7 @@
               <div class="techniques-wrap">
                 <div class="techniques-item">
                   <div class="d-flex align-items-center justify-content-center">
-                    <img src="assets/img/techniques_section/kotlin.png" class="techniques-img img-fluid" alt="Kotlin"
+                    <img src="assets/img/techniques_section/kotlin.webp" width="400" height="400" class="techniques-img img-fluid" alt="Kotlin"
                       title="Kotlin" loading="lazy" decoding="async" />
                   </div>
                   <h3>Kotlin</h3>
@@ -965,7 +974,7 @@
               <div class="techniques-wrap">
                 <div class="techniques-item">
                   <div class="d-flex align-items-center justify-content-center">
-                    <img src="assets/img/techniques_section/swift.png" class="techniques-img img-fluid" alt="Swift"
+                    <img src="assets/img/techniques_section/swift.webp" width="400" height="400" class="techniques-img img-fluid" alt="Swift"
                       title="Swift" loading="lazy" decoding="async" />
                   </div>
                   <h3>Swift</h3>
@@ -977,7 +986,7 @@
               <div class="techniques-wrap">
                 <div class="techniques-item">
                   <div class="d-flex align-items-center justify-content-center">
-                    <img src="assets/img/techniques_section/ionic.png" class="techniques-img img-fluid" alt="Ionic"
+                    <img src="assets/img/techniques_section/ionic.webp" width="400" height="400" class="techniques-img img-fluid" alt="Ionic"
                       title="Ionic" loading="lazy" decoding="async" />
                   </div>
                   <h3>Ionic</h3>
@@ -990,7 +999,7 @@
               <div class="techniques-wrap">
                 <div class="techniques-item">
                   <div class="d-flex align-items-center justify-content-center">
-                    <img src="assets/img/techniques_section/js.png" class="techniques-img img-fluid" alt="JavaScript"
+                    <img src="assets/img/techniques_section/js.webp" width="375" height="375" class="techniques-img img-fluid" alt="JavaScript"
                       title="JavaScript" loading="lazy" decoding="async" />
                   </div>
                   <h3>JavaScript</h3>
@@ -1002,7 +1011,7 @@
               <div class="techniques-wrap">
                 <div class="techniques-item">
                   <div class="d-flex align-items-center justify-content-center">
-                    <img src="assets/img/techniques_section/typescript.png" class="techniques-img img-fluid"
+                    <img src="assets/img/techniques_section/typescript.webp" width="400" height="400" class="techniques-img img-fluid"
                       alt="TypeScript" title="TypeScript" loading="lazy" decoding="async" />
                   </div>
                   <h3>TypeScript</h3>
