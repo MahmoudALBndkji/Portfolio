@@ -171,6 +171,15 @@
   }
 }
 
+/*
+ * Images carry width/height attributes so the browser reserves their space
+ * (no layout shift). This keeps the image ratio when CSS sets only the width.
+ * Rules that set an explicit width and height (logo, icons) still win.
+ */
+img {
+  height: auto;
+}
+
 body {
   font-family: "Open Sans", sans-serif;
   color: var(--darkColor);
