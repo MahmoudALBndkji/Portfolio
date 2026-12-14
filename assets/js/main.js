@@ -20,34 +20,65 @@
       }
     }
   };
-  // Easy on scroll event listener
-  const onscroll = (el, listener) => {
-    el.addEventListener("scroll", listener);
-  };
   // English / Arabic string for text built here (see i18n.js)
   const tr = (en, ar) =>
     window.portfolioI18n ? window.portfolioI18n.pick(en, ar) : en;
   const isRtl = () => document.documentElement.getAttribute("dir") === "rtl";
-  // Navbar links active state on scroll
+  // One passive, rAF-throttled scroll listener for every scroll-driven update.
+  // Sections are measured once, not on every scroll (that forced a re-layout).
+  let measureNavSections = () => {};
+  const scrollTasks = [];
+  let scrollTicking = false;
+  const runScrollTasks = () => {
+    scrollTicking = false;
+    for (let i = 0; i < scrollTasks.length; i++) scrollTasks[i]();
+  };
+  const onPageScroll = () => {
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(runScrollTasks);
+  };
+  document.addEventListener("scroll", onPageScroll, { passive: true });
+  window.addEventListener("resize", () => {
+    measureNavSections();
+    runScrollTasks();
+  });
+  // Lazy images and fonts change the page height after load: measure again then.
+  if (typeof ResizeObserver === "function") {
+    new ResizeObserver(() => measureNavSections()).observe(document.documentElement);
+  }
+  // Navbar links active state on scroll (cached section positions)
   let navbarlinks = select("#navbar .scrollto", true);
-  const navbarlinksActive = () => {
-    let position = window.scrollY + 200;
+  let navSections = [];
+  measureNavSections = () => {
+    navSections = [];
     navbarlinks.forEach((navbarlink) => {
       if (!navbarlink.hash) return;
-      let section = select(navbarlink.hash);
+      const section = select(navbarlink.hash);
       if (!section) return;
-      if (
-        position >= section.offsetTop &&
-        position <= section.offsetTop + section.offsetHeight
-      ) {
-        navbarlink.classList.add("active");
+      navSections.push({
+        link: navbarlink,
+        top: section.offsetTop,
+        bottom: section.offsetTop + section.offsetHeight,
+      });
+    });
+  };
+  const navbarlinksActive = () => {
+    if (!navSections.length) measureNavSections();
+    const position = window.scrollY + 200;
+    navSections.forEach((item) => {
+      if (position >= item.top && position <= item.bottom) {
+        item.link.classList.add("active");
       } else {
-        navbarlink.classList.remove("active");
+        item.link.classList.remove("active");
       }
     });
   };
-  window.addEventListener("load", navbarlinksActive);
-  onscroll(document, navbarlinksActive);
+  window.addEventListener("load", () => {
+    measureNavSections();
+    navbarlinksActive();
+  });
+  scrollTasks.push(navbarlinksActive);
   // Scrolls to an element with header offset
   const scrollto = (el) => {
     let header = select("#header");
@@ -69,7 +100,7 @@
       }
     };
     window.addEventListener("load", headerScrolled);
-    onscroll(document, headerScrolled);
+    scrollTasks.push(headerScrolled);
   }
 
   const HERO_MOBILE_HEADER_EXIT_PX = 20;
@@ -110,18 +141,9 @@
     }
   };
 
-  let heroHeaderRaf = null;
-  const scheduleHeroMobileHeader = () => {
-    if (heroHeaderRaf != null) return;
-    heroHeaderRaf = requestAnimationFrame(() => {
-      heroHeaderRaf = null;
-      updateHeroMobileHeaderHidden();
-    });
-  };
-
   window.addEventListener("load", updateHeroMobileHeaderHidden);
-  document.addEventListener("scroll", scheduleHeroMobileHeader, { passive: true });
   window.addEventListener("resize", updateHeroMobileHeaderHidden);
+  scrollTasks.push(updateHeroMobileHeaderHidden);
 
   // Back to top button
   let backtotop = select(".back-to-top");
@@ -134,7 +156,7 @@
       }
     };
     window.addEventListener("load", toggleBacktotop);
-    onscroll(document, toggleBacktotop);
+    scrollTasks.push(toggleBacktotop);
   }
   const closeMobileNav = () => {
     const navbar = select("#navbar");
@@ -418,10 +440,10 @@ window.matchMedia("(min-width: 992px)").addEventListener("change", (e) => {
 // <div class="container d-flex align-items-center">
 //   <a href="main_page.html">
 //     <h1 class="logo me-auto" title="logo">
-//       <img src="assets/img/hero_scetion/leftTag.png" alt="" />
+//       <img src="assets/img/hero_scetion/leftTag.webp" alt="" />
 //       <a href="main_page.html" style="color: #209dd8">Mahmoud</a>
 //       <a href="main_page.html">
-//         <img src="assets/img/hero_scetion/rightTag.png" alt="" />
+//         <img src="assets/img/hero_scetion/rightTag.webp" alt="" />
 //       </a>
 //     </h1>
 //   </a>
