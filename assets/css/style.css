@@ -336,6 +336,51 @@ hr#sperator {
   margin: 20px 100px;
 }
 
+@media (max-width: 768px) {
+  hr#sperator {
+    margin: 18px 0;
+  }
+}
+
+/*
+ * Education lines: the school and the date each sit on their own line, and the
+ * date never wraps, so a phone shows it as one clean line.
+ */
+.about-edu,
+.about-edu__grade {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin: 0;
+  padding-inline-start: 2rem; /* follows the reading direction (LTR / RTL) */
+}
+
+.about-edu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.about-edu__dates {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+  /* The range is read left to right, also inside the Arabic (RTL) layout. */
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+@media (max-width: 575px) {
+  .about-edu,
+  .about-edu__grade {
+    padding-inline-start: 1rem;
+    font-size: 12.5px;
+  }
+}
+
 /*--------------------------------------------------------------
 # Header
 --------------------------------------------------------------*/
