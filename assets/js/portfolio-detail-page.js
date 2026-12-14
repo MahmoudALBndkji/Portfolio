@@ -152,10 +152,10 @@
       '<h1 class="logo me-auto" title="logo"' +
       arAttr("title", "الشعار") +
       ">" +
-      '<img src="assets/img/hero_scetion/leftTag.png" alt="" loading="lazy" />' +
+      '<img src="assets/img/hero_scetion/leftTag.webp" alt="" loading="lazy" />' +
       '<a href="index.html">Mahmoud</a>' +
       '<a href="index.html">' +
-      '<img src="assets/img/hero_scetion/rightTag.png" alt="" loading="lazy" />' +
+      '<img src="assets/img/hero_scetion/rightTag.webp" alt="" loading="lazy" />' +
       "</a>" +
       "</h1>" +
       "</a>" +

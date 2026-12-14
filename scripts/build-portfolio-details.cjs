@@ -43,32 +43,32 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Login Page",
-        src: "assets/img/portfolio/alArjawi/2_Login_Page.jpg",
+        src: "assets/img/portfolio/alArjawi/2_Login_Page.webp",
         alt: "Login Page",
       },
       {
         title: "Point of Sale Page",
-        src: "assets/img/portfolio/alArjawi/3_POS_Sale_Page.jpg",
+        src: "assets/img/portfolio/alArjawi/3_POS_Sale_Page.webp",
         alt: "Point of Sale Page",
       },
       {
         title: "Production & Customer Orders Pages",
-        src: "assets/img/portfolio/alArjawi/4_Production_and_Customer_Orders_Pages.jpg",
+        src: "assets/img/portfolio/alArjawi/4_Production_and_Customer_Orders_Pages.webp",
         alt: "Production & Customer Orders Pages",
       },
       {
         title: "Stock Balances & Transfer Orders Pages",
-        src: "assets/img/portfolio/alArjawi/5_Stock_Balances_and_Transfer_Orders_Pages.jpg",
+        src: "assets/img/portfolio/alArjawi/5_Stock_Balances_and_Transfer_Orders_Pages.webp",
         alt: "Stock Balances & Transfer Orders Pages",
       },
       {
         title: "Mobile Dashboard & Van Sale Pages",
-        src: "assets/img/portfolio/alArjawi/6_Mobile_Dashboard_and_Van_Sale_Pages.jpg",
+        src: "assets/img/portfolio/alArjawi/6_Mobile_Dashboard_and_Van_Sale_Pages.webp",
         alt: "Mobile Dashboard & Van Sale Pages",
       },
       {
         title: "Mobile Van Stock & Production Orders Pages",
-        src: "assets/img/portfolio/alArjawi/7_Mobile_Van_Stock_and_Production_Pages.jpg",
+        src: "assets/img/portfolio/alArjawi/7_Mobile_Van_Stock_and_Production_Pages.webp",
         alt: "Mobile Van Stock & Production Orders Pages",
       },
     ],
@@ -116,12 +116,12 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Authentication Page",
-        src: "assets/img/portfolio/alsafaExchange/2_Auth_Screen.png",
+        src: "assets/img/portfolio/alsafaExchange/2_Auth_Screen.webp",
         alt: "Authentication Page",
       },
       {
         title: "Home Page & Transfer Money Page",
-        src: "assets/img/portfolio/alsafaExchange/3_Home_Screen_and_Transfer_Screen.png",
+        src: "assets/img/portfolio/alsafaExchange/3_Home_Screen_and_Transfer_Screen.webp",
         alt: "Home Page & Transfer Money Page",
       },
     ],
@@ -149,17 +149,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home Page",
-        src: "assets/img/portfolio/assetManagement/2_Home_Page.png",
+        src: "assets/img/portfolio/assetManagement/2_Home_Page.webp",
         alt: "Home Page",
       },
       {
         title: "Task Details Page",
-        src: "assets/img/portfolio/assetManagement/3_Task_Details_Page.png",
+        src: "assets/img/portfolio/assetManagement/3_Task_Details_Page.webp",
         alt: "Task Details Page",
       },
       {
         title: "Settings Page",
-        src: "assets/img/portfolio/assetManagement/4_Settings_Page.png",
+        src: "assets/img/portfolio/assetManagement/4_Settings_Page.webp",
         alt: "Settings Page",
       },
     ],
@@ -196,17 +196,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home Page",
-        src: "assets/img/portfolio/beaconReader/2_Home_Page.png",
+        src: "assets/img/portfolio/beaconReader/2_Home_Page.webp",
         alt: "Home Page",
       },
       {
         title: "Settings Page",
-        src: "assets/img/portfolio/beaconReader/3_Settings_Page.png",
+        src: "assets/img/portfolio/beaconReader/3_Settings_Page.webp",
         alt: "Settings Page",
       },
       {
         title: "Scaning Beacon Page",
-        src: "assets/img/portfolio/beaconReader/4_Scaning_Beacon_Page.png",
+        src: "assets/img/portfolio/beaconReader/4_Scaning_Beacon_Page.webp",
         alt: "Scaning Beacon Page",
       },
     ],
@@ -253,22 +253,22 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home & Favorites Pages",
-        src: "assets/img/portfolio/clinicCode/2_Home_and_Favorites_Pages.jpg",
+        src: "assets/img/portfolio/clinicCode/2_Home_and_Favorites_Pages.webp",
         alt: "Home & Favorites Pages",
       },
       {
         title: "Search & Filter Pages",
-        src: "assets/img/portfolio/clinicCode/3_Search_and_Filter_Pages.jpg",
+        src: "assets/img/portfolio/clinicCode/3_Search_and_Filter_Pages.webp",
         alt: "Search & Filter Pages",
       },
       {
         title: "Clinic Details & Booking Pages",
-        src: "assets/img/portfolio/clinicCode/4_Clinic_Details_and_Booking_Pages.jpg",
+        src: "assets/img/portfolio/clinicCode/4_Clinic_Details_and_Booking_Pages.webp",
         alt: "Clinic Details & Booking Pages",
       },
       {
         title: "Clinics & Drawer Pages",
-        src: "assets/img/portfolio/clinicCode/5_Clinics_and_Drawer_Pages.jpg",
+        src: "assets/img/portfolio/clinicCode/5_Clinics_and_Drawer_Pages.webp",
         alt: "Clinics & Drawer Pages",
       },
     ],
@@ -309,27 +309,27 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Add Student Screen",
-        src: "assets/img/portfolio/databaseManagement/2_Add_Student_Screen.png",
+        src: "assets/img/portfolio/databaseManagement/2_Add_Student_Screen.webp",
         alt: "Add Student Screen",
       },
       {
         title: "Add Student Screen",
-        src: "assets/img/portfolio/databaseManagement/3_Add_Student_Screen.png",
+        src: "assets/img/portfolio/databaseManagement/3_Add_Student_Screen.webp",
         alt: "Add Student Screen",
       },
       {
         title: "Edit Student Screen",
-        src: "assets/img/portfolio/databaseManagement/4_Edit_Student_Screen.png",
+        src: "assets/img/portfolio/databaseManagement/4_Edit_Student_Screen.webp",
         alt: "Edit Student Screen",
       },
       {
         title: "Store Data Text File Screen",
-        src: "assets/img/portfolio/databaseManagement/5_Store_Data_Text_File_Screen.png",
+        src: "assets/img/portfolio/databaseManagement/5_Store_Data_Text_File_Screen.webp",
         alt: "Store Data Text File Screen",
       },
       {
         title: "Store Data Access Screen",
-        src: "assets/img/portfolio/databaseManagement/6_Store_Data_Access_Screen.png",
+        src: "assets/img/portfolio/databaseManagement/6_Store_Data_Access_Screen.webp",
         alt: "Store Data Access Screen",
       },
     ],
@@ -359,47 +359,47 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Create Account Screen",
-        src: "assets/img/portfolio/lister/2_Create_Account_Screen.png",
+        src: "assets/img/portfolio/lister/2_Create_Account_Screen.webp",
         alt: "Create Account Screen",
       },
       {
         title: "Home Screen",
-        src: "assets/img/portfolio/lister/3_Home_Screen.png",
+        src: "assets/img/portfolio/lister/3_Home_Screen.webp",
         alt: "Home Screen",
       },
       {
         title: "Home Screen",
-        src: "assets/img/portfolio/lister/4_Home_Screen.png",
+        src: "assets/img/portfolio/lister/4_Home_Screen.webp",
         alt: "Home Screen",
       },
       {
         title: "Forget Password Verification Screen",
-        src: "assets/img/portfolio/lister/5_Forget_Password_Verification_Screen.png",
+        src: "assets/img/portfolio/lister/5_Forget_Password_Verification_Screen.webp",
         alt: "Forget Password Verification Screen",
       },
       {
         title: "Google Map Screen",
-        src: "assets/img/portfolio/lister/6_Google_Map_Screen.png",
+        src: "assets/img/portfolio/lister/6_Google_Map_Screen.webp",
         alt: "Google Map Screen",
       },
       {
         title: "Menu Screen",
-        src: "assets/img/portfolio/lister/7_Menu_Screen.png",
+        src: "assets/img/portfolio/lister/7_Menu_Screen.webp",
         alt: "Menu Screen",
       },
       {
         title: "Menu Screen",
-        src: "assets/img/portfolio/lister/8_Menu_Screen.png",
+        src: "assets/img/portfolio/lister/8_Menu_Screen.webp",
         alt: "Menu Screen",
       },
       {
         title: "Menu Screen",
-        src: "assets/img/portfolio/lister/9_Menu_Screen.png",
+        src: "assets/img/portfolio/lister/9_Menu_Screen.webp",
         alt: "Menu Screen",
       },
       {
         title: "Menu Screen",
-        src: "assets/img/portfolio/lister/10_Menu_Screen.png",
+        src: "assets/img/portfolio/lister/10_Menu_Screen.webp",
         alt: "Menu Screen",
       },
     ],
@@ -434,17 +434,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Login Screen",
-        src: "assets/img/portfolio/mallToGo/2_Login_Page_Screen.png",
+        src: "assets/img/portfolio/mallToGo/2_Login_Page_Screen.webp",
         alt: "Login Screen",
       },
       {
         title: "Edit Account Screen",
-        src: "assets/img/portfolio/mallToGo/3_Edit_Account_Screen.png",
+        src: "assets/img/portfolio/mallToGo/3_Edit_Account_Screen.webp",
         alt: "Edit Account Screen",
       },
       {
         title: "Print Invoice Screen",
-        src: "assets/img/portfolio/mallToGo/4_Print_Invoice_Screen.png",
+        src: "assets/img/portfolio/mallToGo/4_Print_Invoice_Screen.webp",
         alt: "Print Invoice Screen",
       },
     ],
@@ -491,17 +491,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Discover & About Pages",
-        src: "assets/img/portfolio/messilahBeach/2_Discover_and_About_Pages.jpg",
+        src: "assets/img/portfolio/messilahBeach/2_Discover_and_About_Pages.webp",
         alt: "Discover & About Pages",
       },
       {
         title: "Offering & Services Pages",
-        src: "assets/img/portfolio/messilahBeach/3_Offering_Pages.jpg",
+        src: "assets/img/portfolio/messilahBeach/3_Offering_Pages.webp",
         alt: "Offering & Services Pages",
       },
       {
         title: "Entertainment Page",
-        src: "assets/img/portfolio/messilahBeach/4_Entertainment_Page.jpg",
+        src: "assets/img/portfolio/messilahBeach/4_Entertainment_Page.webp",
         alt: "Entertainment Page",
       },
     ],
@@ -534,22 +534,22 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Categories & Products Pages",
-        src: "assets/img/portfolio/newparkAgents/2_Categories_and_Products_Pages.png",
+        src: "assets/img/portfolio/newparkAgents/2_Categories_and_Products_Pages.webp",
         alt: "Categories & Products Pages",
       },
       {
         title: "Cart Pages",
-        src: "assets/img/portfolio/newparkAgents/3_Cart_Pages.png",
+        src: "assets/img/portfolio/newparkAgents/3_Cart_Pages.webp",
         alt: "Cart Pages",
       },
       {
         title: "Reports Page",
-        src: "assets/img/portfolio/newparkAgents/4_Report_Page.png",
+        src: "assets/img/portfolio/newparkAgents/4_Report_Page.webp",
         alt: "Reports Page",
       },
       {
         title: "Orders Pages",
-        src: "assets/img/portfolio/newparkAgents/5_Orders_Pages.png",
+        src: "assets/img/portfolio/newparkAgents/5_Orders_Pages.webp",
         alt: "Orders Page",
       },
     ],
@@ -597,17 +597,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Selected Country Page",
-        src: "assets/img/portfolio/openVpn/2_Selected_Country_Page.png",
+        src: "assets/img/portfolio/openVpn/2_Selected_Country_Page.webp",
         alt: "Selected Country Page",
       },
       {
         title: "Connection VPN Page",
-        src: "assets/img/portfolio/openVpn/3_Connection_VPN.png",
+        src: "assets/img/portfolio/openVpn/3_Connection_VPN.webp",
         alt: "Connection VPN Page",
       },
       {
         title: "Network Details Info Page",
-        src: "assets/img/portfolio/openVpn/4_Network_Details_Info_Page.png",
+        src: "assets/img/portfolio/openVpn/4_Network_Details_Info_Page.webp",
         alt: "Network Details Info Page",
       },
     ],
@@ -636,42 +636,42 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home Screen",
-        src: "assets/img/portfolio/ponderMore/2_Home_Page.png",
+        src: "assets/img/portfolio/ponderMore/2_Home_Page.webp",
         alt: "Home Screen",
       },
       {
         title: "Excercises Screen",
-        src: "assets/img/portfolio/ponderMore/3_Exercises_Page.png",
+        src: "assets/img/portfolio/ponderMore/3_Exercises_Page.webp",
         alt: "Excercises Screen",
       },
       {
         title: "Excercises Screen",
-        src: "assets/img/portfolio/ponderMore/4_Excercise_Page.png",
+        src: "assets/img/portfolio/ponderMore/4_Excercise_Page.webp",
         alt: "Excercises Screen",
       },
       {
         title: "Locked Level & Break Time Screen",
-        src: "assets/img/portfolio/ponderMore/5_Locked_Break_Screen.png",
+        src: "assets/img/portfolio/ponderMore/5_Locked_Break_Screen.webp",
         alt: "Locked Level & Break Time Screen",
       },
       {
         title: "Change Image & Drawer Screen",
-        src: "assets/img/portfolio/ponderMore/6_Image_Drawer_Page.png",
+        src: "assets/img/portfolio/ponderMore/6_Image_Drawer_Page.webp",
         alt: "Change Image & Drawer Screen",
       },
       {
         title: "FeedBack Screen",
-        src: "assets/img/portfolio/ponderMore/7_FeedBack_Screen.png",
+        src: "assets/img/portfolio/ponderMore/7_FeedBack_Screen.webp",
         alt: "FeedBack Screen",
       },
       {
         title: "Rate Screen",
-        src: "assets/img/portfolio/ponderMore/8_Rate_Page.png",
+        src: "assets/img/portfolio/ponderMore/8_Rate_Page.webp",
         alt: "Rate Screen",
       },
       {
         title: "App Developer Screen",
-        src: "assets/img/portfolio/ponderMore/9_App_Developer_Page.png",
+        src: "assets/img/portfolio/ponderMore/9_App_Developer_Page.webp",
         alt: "App Developer Screen",
       },
     ],
@@ -704,22 +704,22 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Authentication Page",
-        src: "assets/img/portfolio/rdsBox/2_Auth_Page.png",
+        src: "assets/img/portfolio/rdsBox/2_Auth_Page.webp",
         alt: "Authentication Page",
       },
       {
         title: "User Home Page",
-        src: "assets/img/portfolio/rdsBox/3_User_Home_Page.png",
+        src: "assets/img/portfolio/rdsBox/3_User_Home_Page.webp",
         alt: "User Home Page",
       },
       {
         title: "Buy Box Pages",
-        src: "assets/img/portfolio/rdsBox/4_Buy_Box_Pages.png",
+        src: "assets/img/portfolio/rdsBox/4_Buy_Box_Pages.webp",
         alt: "Buy Box Pages",
       },
       {
         title: "Orders For Driver Pages",
-        src: "assets/img/portfolio/rdsBox/5_Orders_For_Driver_Pages.png",
+        src: "assets/img/portfolio/rdsBox/5_Orders_For_Driver_Pages.webp",
         alt: "Orders For Driver Pages",
       },
     ],
@@ -747,17 +747,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home Page",
-        src: "assets/img/portfolio/realEstate/2_Home_Page.png",
+        src: "assets/img/portfolio/realEstate/2_Home_Page.webp",
         alt: "Home Page",
       },
       {
         title: "Details Home Page",
-        src: "assets/img/portfolio/realEstate/3_Details_Home_Page.png",
+        src: "assets/img/portfolio/realEstate/3_Details_Home_Page.webp",
         alt: "Details Home Page",
       },
       {
         title: "Home Page & Drawer",
-        src: "assets/img/portfolio/realEstate/4_Home_Page_and_Drawer.png",
+        src: "assets/img/portfolio/realEstate/4_Home_Page_and_Drawer.webp",
         alt: "Home Page & Drawer",
       },
     ],
@@ -797,37 +797,37 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home Screen",
-        src: "assets/img/portfolio/salla/2_Home_Page.png",
+        src: "assets/img/portfolio/salla/2_Home_Page.webp",
         alt: "Home Screen",
       },
       {
         title: "Product Details Screen",
-        src: "assets/img/portfolio/salla/3_Product_Details.png",
+        src: "assets/img/portfolio/salla/3_Product_Details.webp",
         alt: "Product Details Screen",
       },
       {
         title: "Categories Screen",
-        src: "assets/img/portfolio/salla/4_Categories_Page.png",
+        src: "assets/img/portfolio/salla/4_Categories_Page.webp",
         alt: "Categories Screen",
       },
       {
         title: "Favorites Screen",
-        src: "assets/img/portfolio/salla/5_Favorites_Page.png",
+        src: "assets/img/portfolio/salla/5_Favorites_Page.webp",
         alt: "Favorites Screen",
       },
       {
         title: "Search Screen",
-        src: "assets/img/portfolio/salla/6_Search_Page.png",
+        src: "assets/img/portfolio/salla/6_Search_Page.webp",
         alt: "Search Screen",
       },
       {
         title: "Settings Screen",
-        src: "assets/img/portfolio/salla/7_Settings_Page.png",
+        src: "assets/img/portfolio/salla/7_Settings_Page.webp",
         alt: "Settings Screen",
       },
       {
         title: "Poster",
-        src: "assets/img/portfolio/salla/poster.png",
+        src: "assets/img/portfolio/salla/poster.webp",
         alt: "Poster",
       },
     ],
@@ -868,17 +868,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Dashboard Page",
-        src: "assets/img/portfolio/spotBooks/2_Dashboard_Page.png",
+        src: "assets/img/portfolio/spotBooks/2_Dashboard_Page.webp",
         alt: "Dashboard Page",
       },
       {
         title: "Home Page",
-        src: "assets/img/portfolio/spotBooks/3_Home_Page.png",
+        src: "assets/img/portfolio/spotBooks/3_Home_Page.webp",
         alt: "Home Page",
       },
       {
         title: "Invoice Format Page",
-        src: "assets/img/portfolio/spotBooks/4_Invoice_Format_Page.png",
+        src: "assets/img/portfolio/spotBooks/4_Invoice_Format_Page.webp",
         alt: "Invoice Format Page",
       },
     ],
@@ -923,22 +923,22 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Select Language Page",
-        src: "assets/img/portfolio/taMew/2_Select_Language_Page.png",
+        src: "assets/img/portfolio/taMew/2_Select_Language_Page.webp",
         alt: "Select Language Page",
       },
       {
         title: "Drawer & Minsity App Page",
-        src: "assets/img/portfolio/taMew/3_Drawer_and_Minsity_App_Page.png",
+        src: "assets/img/portfolio/taMew/3_Drawer_and_Minsity_App_Page.webp",
         alt: "Drawer & Minsity App Page",
       },
       {
         title: "Log Attendance Page",
-        src: "assets/img/portfolio/taMew/4_Log_Attendance_Page.png",
+        src: "assets/img/portfolio/taMew/4_Log_Attendance_Page.webp",
         alt: "Log Attendance Page",
       },
       {
         title: "Questions & Answers Page",
-        src: "assets/img/portfolio/taMew/5_Questions_and_Answers_Page.png",
+        src: "assets/img/portfolio/taMew/5_Questions_and_Answers_Page.webp",
         alt: "Questions & Answers Page",
       },
     ],
@@ -967,27 +967,27 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Login & Register Screen",
-        src: "assets/img/portfolio/toKnowMe/2_Logining_Pages.png",
+        src: "assets/img/portfolio/toKnowMe/2_Logining_Pages.webp",
         alt: "Login & Register Screen",
       },
       {
         title: "Home Screen",
-        src: "assets/img/portfolio/toKnowMe/3_MainPage_Sharing.png",
+        src: "assets/img/portfolio/toKnowMe/3_MainPage_Sharing.webp",
         alt: "Home Screen",
       },
       {
         title: "Chat & Create Post Screen",
-        src: "assets/img/portfolio/toKnowMe/4_Chat_CreatePost.png",
+        src: "assets/img/portfolio/toKnowMe/4_Chat_CreatePost.webp",
         alt: "Chat & Create Post Screen",
       },
       {
         title: "Friends & Settings Screen",
-        src: "assets/img/portfolio/toKnowMe/5_Friends_SettingsPage.png",
+        src: "assets/img/portfolio/toKnowMe/5_Friends_SettingsPage.webp",
         alt: "Friends & Settings Screen",
       },
       {
         title: "Poster",
-        src: "assets/img/portfolio/toKnowMe/poster.png",
+        src: "assets/img/portfolio/toKnowMe/poster.webp",
         alt: "Poster",
       },
     ],
@@ -1024,17 +1024,17 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home Page",
-        src: "assets/img/portfolio/treema/2_Home_Page.png",
+        src: "assets/img/portfolio/treema/2_Home_Page.webp",
         alt: "Home Page",
       },
       {
         title: "Product Details Page",
-        src: "assets/img/portfolio/treema/3_Product_Details_Page.png",
+        src: "assets/img/portfolio/treema/3_Product_Details_Page.webp",
         alt: "Product Details Page",
       },
       {
         title: "Cart Page",
-        src: "assets/img/portfolio/treema/4_Cart_Page.png",
+        src: "assets/img/portfolio/treema/4_Cart_Page.webp",
         alt: "Cart Page",
       },
     ],
@@ -1062,22 +1062,22 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Authentication Page",
-        src: "assets/img/portfolio/trasoolOnline/2_Auth_Page.png",
+        src: "assets/img/portfolio/trasoolOnline/2_Auth_Page.webp",
         alt: "Authentication Page",
       },
       {
         title: "My Forms Page",
-        src: "assets/img/portfolio/trasoolOnline/3_My_Forms_Page.png",
+        src: "assets/img/portfolio/trasoolOnline/3_My_Forms_Page.webp",
         alt: "My Forms Page",
       },
       {
         title: "Send Mail Page",
-        src: "assets/img/portfolio/trasoolOnline/4_Send_Mail_Page.png",
+        src: "assets/img/portfolio/trasoolOnline/4_Send_Mail_Page.webp",
         alt: "Send Mail Page",
       },
       {
         title: "Profile Pages",
-        src: "assets/img/portfolio/trasoolOnline/5_Profile_Pages.png",
+        src: "assets/img/portfolio/trasoolOnline/5_Profile_Pages.webp",
         alt: "Profile Pages",
       },
     ],
@@ -1124,47 +1124,47 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Home Page",
-        src: "assets/img/portfolio/wafra/2_Home_Page.png",
+        src: "assets/img/portfolio/wafra/2_Home_Page.webp",
         alt: "Home Page",
       },
       {
         title: "Festival Offers Page",
-        src: "assets/img/portfolio/wafra/3_Festival_Offers_Page.png",
+        src: "assets/img/portfolio/wafra/3_Festival_Offers_Page.webp",
         alt: "Festival Offers Page",
       },
       {
         title: "BarCode Reader Page",
-        src: "assets/img/portfolio/wafra/4_BarCode_Reader_Page.png",
+        src: "assets/img/portfolio/wafra/4_BarCode_Reader_Page.webp",
         alt: "BarCode Reader Page",
       },
       {
         title: "Shareholder Profits Page",
-        src: "assets/img/portfolio/wafra/5_Shareholder_Profits_Page.png",
+        src: "assets/img/portfolio/wafra/5_Shareholder_Profits_Page.webp",
         alt: "Shareholder Profits Page",
       },
       {
         title: "Association News Page",
-        src: "assets/img/portfolio/wafra/6_Association_News_Page.png",
+        src: "assets/img/portfolio/wafra/6_Association_News_Page.webp",
         alt: "Association News Page",
       },
       {
         title: "Branches and Services Page",
-        src: "assets/img/portfolio/wafra/7_Branches_and_Services_Page.png",
+        src: "assets/img/portfolio/wafra/7_Branches_and_Services_Page.webp",
         alt: "Branches and Services Page",
       },
       {
         title: "Search For Product Page",
-        src: "assets/img/portfolio/wafra/8_Search_For_Product_Page.png",
+        src: "assets/img/portfolio/wafra/8_Search_For_Product_Page.webp",
         alt: "Search For Product Page",
       },
       {
         title: "Report Item Page",
-        src: "assets/img/portfolio/wafra/9_Report_Item_Page.png",
+        src: "assets/img/portfolio/wafra/9_Report_Item_Page.webp",
         alt: "Report Item Page",
       },
       {
         title: "Board Directors Page",
-        src: "assets/img/portfolio/wafra/10_Board_Directors_Page.png",
+        src: "assets/img/portfolio/wafra/10_Board_Directors_Page.webp",
         alt: "Board Directors Page",
       },
     ],
@@ -1229,27 +1229,27 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Dashboard Page",
-        src: "assets/img/portfolio/wakeed/2_Dashboard_Page.jpg",
+        src: "assets/img/portfolio/wakeed/2_Dashboard_Page.webp",
         alt: "Dashboard Page",
       },
       {
         title: "Issued Cheque Pages",
-        src: "assets/img/portfolio/wakeed/3_Issued_Cheque_Pages.jpg",
+        src: "assets/img/portfolio/wakeed/3_Issued_Cheque_Pages.webp",
         alt: "Issued Cheque Pages",
       },
       {
         title: "Settings Page",
-        src: "assets/img/portfolio/wakeed/4_Settings_Page.jpg",
+        src: "assets/img/portfolio/wakeed/4_Settings_Page.webp",
         alt: "Settings Page",
       },
       {
         title: "Roles, Cloud Storage & API",
-        src: "assets/img/portfolio/wakeed/5_Roles_Cloud_Storage_and_API.jpg",
+        src: "assets/img/portfolio/wakeed/5_Roles_Cloud_Storage_and_API.webp",
         alt: "Roles, Cloud Storage & API",
       },
       {
         title: "Event Log, Interactive UI & Backup",
-        src: "assets/img/portfolio/wakeed/6_Event_Log_and_Backup.jpg",
+        src: "assets/img/portfolio/wakeed/6_Event_Log_and_Backup.webp",
         alt: "Event Log, Interactive UI & Backup",
       },
     ],
@@ -1295,27 +1295,27 @@ const portfolioDetails = {
     gallery: [
       {
         title: "Introduction Screens",
-        src: "assets/img/portfolio/worldNews/2_Introduction_Pages.png",
+        src: "assets/img/portfolio/worldNews/2_Introduction_Pages.webp",
         alt: "Introduction Screens",
       },
       {
         title: "Home & Search Screen",
-        src: "assets/img/portfolio/worldNews/3_ Main_Search_Page.png",
+        src: "assets/img/portfolio/worldNews/3_ Main_Search_Page.webp",
         alt: "Home & Search Screen",
       },
       {
         title: "Rate Screen",
-        src: "assets/img/portfolio/worldNews/4_Rating_Page.png",
+        src: "assets/img/portfolio/worldNews/4_Rating_Page.webp",
         alt: "Rate Screen",
       },
       {
         title: "Login & Drawer Screen",
-        src: "assets/img/portfolio/worldNews/5_drawer_connect_page.png",
+        src: "assets/img/portfolio/worldNews/5_drawer_connect_page.webp",
         alt: "Login & Drawer Screen",
       },
       {
         title: "Poster",
-        src: "assets/img/portfolio/worldNews/poster.png",
+        src: "assets/img/portfolio/worldNews/poster.webp",
         alt: "Poster",
       },
     ],
