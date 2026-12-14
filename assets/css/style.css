@@ -1573,8 +1573,17 @@ section#hero.hero-engine {
     display: none;
   }
 
+  /* On a phone the extreme left/right positions pushed these icons half
+     off the screen, so keep them inside the section. */
+  .hero-floating-icons .hero-float-item,
+  .techniques-floating-icons .hero-float-item {
+    left: clamp(28px, var(--lx), calc(100% - 28px));
+    top: clamp(28px, var(--ty), calc(100% - 28px));
+  }
+
   .hero-float-motion {
     font-size: clamp(1.15rem, 4vw, 1.65rem);
+    color: rgba(255, 255, 255, 0.34);
   }
 }
 
@@ -1814,21 +1823,23 @@ section#hero.hero-engine {
 
   #hero .container .row .info {
     margin: 0.5rem auto 1rem;
-    padding: 0.5rem 0.25rem;
+    padding: 0.5rem 0.5rem;
     display: flex;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: clamp(0.08rem, 1vw, 0.3rem);
+    gap: clamp(0.2rem, 1.2vw, 0.5rem);
     width: 100%;
     max-width: 100%;
   }
 
+  /* Six icons must fit from 320px up: size follows the screen, and the
+     row wraps instead of clipping the first and last icon. */
   #hero .container .row .info .con i {
-    margin: 0px 3px;
-    width: 48px;
-    height: 48px;
-    font-size: 21px;
+    margin: 0;
+    width: clamp(36px, 11.5vw, 48px);
+    height: clamp(36px, 11.5vw, 48px);
+    font-size: clamp(17px, 5vw, 21px);
   }
 }
 
@@ -1854,11 +1865,6 @@ section#hero.hero-engine {
     width: 80%;
   }
 
-  #hero .container .row .info .con i {
-    width: 44px;
-    height: 44px;
-    font-size: 19px;
-  }
 
   #hero .btn-get-started,
   #portfolio-details .container .portfolio-info ul a.btn-get-started {
