@@ -3586,3 +3586,38 @@ html[lang="ar"] .navbar-mobile ul::before {
     float: none;
   }
 }
+
+/*
+ * Phone header: the same row also holds the menu, language and theme controls,
+ * so </Mahmoud> must stay small and on one line.
+ */
+@media (max-width: 767px) {
+  #header .logo {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    line-height: 1.2;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  #header .logo a {
+    white-space: nowrap;
+  }
+
+  #header .logo img {
+    max-height: 22px;
+    max-width: 22px;
+  }
+}
+
+@media (max-width: 400px) {
+  #header .logo {
+    font-size: 13px;
+  }
+
+  #header .logo img {
+    max-height: 18px;
+    max-width: 18px;
+  }
+}
